@@ -1,0 +1,5 @@
+{
+  "name": "SentiMind AI - Advanced Sentiment Analysis",
+  "description": "A high-performance sentiment analysis system leveraging Gemini for transformer-level contextual understanding and simulated baseline models for comparative performance analytics.",
+  "requestFramePermissions": []
+}
